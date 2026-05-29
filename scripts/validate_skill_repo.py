@@ -43,6 +43,8 @@ if skill.exists():
 for path in ROOT.rglob("*"):
     if path.is_file():
         rel = path.relative_to(ROOT).as_posix()
+        if rel.startswith(".git/"):
+            continue
         if rel.startswith(".better-every-run/") or rel.startswith(".agent/"):
             errors.append(f"private artifact included: {rel}")
         if rel == "scripts/validate_skill_repo.py":

@@ -3,6 +3,8 @@ name: human-writing
 description: "Draft or review writing to avoid structural AI tells and preserve a rough human voice."
 metadata:
   version: "0.1.1"
+homepage: "https://github.com/LeoStehlik/human-writing"
+license: "MIT"
 ---
 # Human Writing
 
